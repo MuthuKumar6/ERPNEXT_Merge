@@ -351,9 +351,9 @@ doc_events = {
     },
     "Purchase Order":{
         "before_save"  : "ect_infra_customizations.ect_infra_customizations.api.before_save_po_pr",
-        "on_update_after_submit"  : "ect_infra_customizations.ect_infra_customizations.api.on_update_after_submit_po",
-        "before_submit"  : ["ect_infra_customizations.ect_infra_customizations.api.before_submit_mr_po_pr","ect_infra_customizations.ect_infra_customizations.api.item_supplier_update"],
-        "on_submit"  : "ect_infra_customizations.ect_infra_customizations.api.on_submit_mr_po_pr",
+        "on_update_after_submit"  : ["ect_infra_customizations.ect_infra_customizations.api.on_update_after_submit_po"],
+        "before_submit"  : ["ect_infra_customizations.ect_infra_customizations.api.before_submit_mr_po_pr","ect_infra_customizations.ect_infra_customizations.api.item_supplier_update", "ect_infra_customizations.api.revise_purchase_order.relink_purchase_receipts_after_amend"],
+        "on_submit"  : ["ect_infra_customizations.ect_infra_customizations.api.on_submit_mr_po_pr"],
         "on_trash"  : "ect_infra_customizations.ect_infra_customizations.api.on_trash_mr_po_pr",
         "before_cancel"  : "ect_infra_customizations.ect_infra_customizations.api.before_cancel_po_pr"
     },
@@ -367,12 +367,14 @@ doc_events = {
      "Purchase Invoice":{
         "before_save"  : "ect_infra_customizations.ect_infra_customizations.api.before_insert_validation",
         "before_submit"  : "ect_infra_customizations.ect_infra_customizations.api.before_insert_validation",
+        "validate": "ect_infra_customizations.api.revise_purchase_order.validate_invoice_qty_vs_po"
     },
-    
+     "Cost Family Division":{
+         "on_submit":"ect_infra_customizations.api.create_item_from_cost_division.create_item_from_cost_division"
+     }
+
 }
 
-
- 
 # Scheduled Tasks
 # ---------------
 

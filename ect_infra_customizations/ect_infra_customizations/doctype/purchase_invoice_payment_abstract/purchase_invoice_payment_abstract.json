@@ -10,8 +10,9 @@
   "sino",
   "description",
   "per",
-  "current_bill",
   "previous_bill",
+  "current_bill",
+  "type",
   "column_break_s9ycv",
   "total_value_upto_this_bill",
   "remarks",
@@ -69,17 +70,25 @@
    "fieldtype": "Int",
    "in_list_view": 1,
    "label": "Percentage"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": "BOQ\nCOS"
   }
  ],
+ "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2024-08-07 19:11:46.980077",
+ "modified": "2025-12-02 12:06:48.220582",
  "modified_by": "Administrator",
  "module": "Ect Infra Customizations",
  "name": "Purchase Invoice Payment Abstract",
  "owner": "Administrator",
  "permissions": [],
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": []

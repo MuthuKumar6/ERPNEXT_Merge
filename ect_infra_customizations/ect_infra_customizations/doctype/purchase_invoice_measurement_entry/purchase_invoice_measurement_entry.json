@@ -7,13 +7,18 @@
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
+  "type",
   "boq_no",
   "boq_short_name",
   "cost_family_code",
   "cost_package_code",
   "cost_group_code",
   "service_code",
+  "boq_reference",
+  "is_edited",
+  "rate",
   "column_break_yno5b",
+  "items",
   "descriptions",
   "uom",
   "quantity",
@@ -21,7 +26,9 @@
   "length",
   "breath",
   "depth",
-  "total_qty"
+  "total_qty",
+  "previous_bill_qty",
+  "cumulative_bill_qty"
  ],
  "fields": [
   {
@@ -46,6 +53,7 @@
   {
    "fieldname": "cost_package_code",
    "fieldtype": "Link",
+   "hidden": 1,
    "in_list_view": 1,
    "label": "Cost Package Code",
    "options": "Cost Package"
@@ -53,6 +61,7 @@
   {
    "fieldname": "cost_group_code",
    "fieldtype": "Link",
+   "hidden": 1,
    "in_list_view": 1,
    "label": "Cost Group Code",
    "options": "Cost Group"
@@ -60,6 +69,7 @@
   {
    "fieldname": "service_code",
    "fieldtype": "Data",
+   "hidden": 1,
    "in_list_view": 1,
    "label": "Service Code"
   },
@@ -113,18 +123,63 @@
    "fieldname": "total_qty",
    "fieldtype": "Int",
    "in_list_view": 1,
-   "label": "Total Qty"
+   "label": "Total Qty (Current Qty)"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": "BOQ\nCOS"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Items"
+  },
+  {
+   "default": "0",
+   "fieldname": "previous_bill_qty",
+   "fieldtype": "Int",
+   "label": "Previous Bill Qty"
+  },
+  {
+   "fieldname": "cumulative_bill_qty",
+   "fieldtype": "Int",
+   "label": "Cumulative Bill Qty"
+  },
+  {
+   "fieldname": "boq_reference",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "BOQ Reference",
+   "options": "Project Setup Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_edited",
+   "fieldtype": "Check",
+   "label": "Is Edited"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Rate"
   }
  ],
+ "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2024-05-28 17:46:59.768036",
+ "modified": "2025-12-16 13:00:49.911898",
  "modified_by": "Administrator",
  "module": "Ect Infra Customizations",
  "name": "Purchase Invoice Measurement Entry",
  "owner": "Administrator",
  "permissions": [],
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": []

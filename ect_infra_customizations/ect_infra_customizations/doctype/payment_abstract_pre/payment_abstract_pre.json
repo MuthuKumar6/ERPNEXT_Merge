@@ -1,0 +1,84 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-04-24 17:23:42.786965",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sino",
+  "description",
+  "percentage",
+  "total_value_upto_this_bill",
+  "column_break_s9ycv",
+  "previous_bill",
+  "current_bill",
+  "remarks",
+  "comments"
+ ],
+ "fields": [
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Description"
+  },
+  {
+   "fieldname": "percentage",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Percentage"
+  },
+  {
+   "fieldname": "total_value_upto_this_bill",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Value Upto This Bill"
+  },
+  {
+   "fieldname": "previous_bill",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Previous Bill"
+  },
+  {
+   "fieldname": "current_bill",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Current Bill"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_s9ycv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sino",
+   "fieldtype": "Data",
+   "label": "SI.No"
+  },
+  {
+   "fieldname": "comments",
+   "fieldtype": "Data",
+   "label": "Comments"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-05-28 14:55:10.468994",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Payment Abstract Pre",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

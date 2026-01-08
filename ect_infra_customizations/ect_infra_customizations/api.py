@@ -136,6 +136,8 @@ def on_submit_mr_po_pr(doc,method=None):
 
 @frappe.whitelist()
 def before_submit_mr_po_pr(doc,method=None):
+    print("docs of MR", doc)
+    frappe.msgprint("function call from point 1")
     if doc.items:
         for item in doc.items:
             if item.custom_project_code and item.custom_project_type and item.custom_cost_type:
@@ -384,7 +386,7 @@ def before_cancel_mr_po_pr(doc,method=None):
                     "project_type":item.custom_project_type,
                     "cost_type":item.custom_cost_type,
                 }) 
-                quantity_add=None
+                quantity_add=None   
                 quantity_remove=None
                 amount_addition=None
                 amount_removed=None
@@ -848,12 +850,6 @@ def set_Resent(docname):
         project_registers.status="Resend"
         project_registers.save()
         frappe.db.commit()
-
-
-
-
-
-
 
 @frappe.whitelist(allow_guest=True)
 def Create_ProjectRegisterBoq(creator=None, jobcode=None, project=None):
@@ -2257,7 +2253,8 @@ def get_boq_details(boq=None):
         PSD.sales_amount_basic_i,
         PSD.gsti,
         PSD.gst_ratei,
-        PSD.net_amounti
+        PSD.net_amounti,
+        PSD.name
     FROM
        `tabProject Setup Details` AS PSD
     INNER JOIN

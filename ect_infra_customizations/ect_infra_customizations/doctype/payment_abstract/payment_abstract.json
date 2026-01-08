@@ -1,83 +1,68 @@
 {
  "actions": [],
  "allow_rename": 1,
- "creation": "2024-04-24 17:23:42.786965",
- "default_view": "List",
+ "creation": "2025-10-30 14:40:44.303484",
  "doctype": "DocType",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
-  "sino",
-  "description",
-  "percentage",
-  "total_value_upto_this_bill",
-  "column_break_s9ycv",
-  "previous_bill",
-  "current_bill",
-  "remarks",
-  "comments"
+  "date_of_payment",
+  "mode_of_payment",
+  "bill_ref",
+  "cheque_no",
+  "payment_received",
+  "type"
  ],
  "fields": [
   {
-   "fieldname": "description",
-   "fieldtype": "Data",
+   "fieldname": "date_of_payment",
+   "fieldtype": "Date",
    "in_list_view": 1,
-   "label": "Description"
+   "label": "Date Of Payment"
   },
   {
-   "fieldname": "percentage",
+   "fieldname": "mode_of_payment",
    "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "Percentage"
+   "label": "Mode Of Payment"
   },
   {
-   "fieldname": "total_value_upto_this_bill",
+   "fieldname": "bill_ref",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Bill Ref",
+   "options": "Payment Entry"
+  },
+  {
+   "fieldname": "cheque_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cheque No"
+  },
+  {
+   "fieldname": "payment_received",
    "fieldtype": "Currency",
    "in_list_view": 1,
-   "label": "Total Value Upto This Bill"
+   "label": "Payment Received"
   },
   {
-   "fieldname": "previous_bill",
-   "fieldtype": "Currency",
-   "in_list_view": 1,
-   "label": "Previous Bill"
-  },
-  {
-   "fieldname": "current_bill",
-   "fieldtype": "Currency",
-   "in_list_view": 1,
-   "label": "Current Bill"
-  },
-  {
-   "fieldname": "remarks",
+   "fieldname": "type",
    "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "Remarks"
-  },
-  {
-   "fieldname": "column_break_s9ycv",
-   "fieldtype": "Column Break"
-  },
-  {
-   "fieldname": "sino",
-   "fieldtype": "Data",
-   "label": "SI.No"
-  },
-  {
-   "fieldname": "comments",
-   "fieldtype": "Data",
-   "label": "Comments"
+   "label": "Type"
   }
  ],
+ "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2024-05-28 14:55:10.468994",
+ "modified": "2025-12-23 11:50:34.890882",
  "modified_by": "Administrator",
  "module": "Ect Infra Customizations",
  "name": "Payment Abstract",
  "owner": "Administrator",
  "permissions": [],
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": []

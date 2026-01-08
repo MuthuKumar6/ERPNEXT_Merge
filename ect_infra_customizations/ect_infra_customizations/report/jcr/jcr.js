@@ -3,8 +3,13 @@
 /* eslint-disable */
 
 frappe.query_reports["JCR"] = {
-	"filters": [
-		{"label": " Project Code", "fieldname": "project_code", "fieldtype": "Link", "options":"Project ACE", "width": 200},
-
-	]
+  filters: [
+    {
+      label: " Project Code",
+      fieldname: "project_code",
+      fieldtype: "Link",
+      options: "Project ACE",
+      width: 200,
+    },
+  ],
 };

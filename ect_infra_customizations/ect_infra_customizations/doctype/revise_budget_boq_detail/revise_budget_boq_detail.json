@@ -16,6 +16,7 @@
   "units",
   "quantityi",
   "sales_ratei",
+  "is_cos",
   "column_break_uzfyk",
   "sales_amount_basic_i",
   "gsti",
@@ -169,17 +170,26 @@
    "fieldname": "attach_file_3",
    "fieldtype": "Attach",
    "label": "Attach File 3"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cos",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is COS"
   }
  ],
+ "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2024-09-03 17:27:05.373221",
+ "modified": "2025-12-05 13:17:02.479030",
  "modified_by": "Administrator",
  "module": "Ect Infra Customizations",
  "name": "Revise Budget Boq Detail",
  "owner": "Administrator",
  "permissions": [],
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": []

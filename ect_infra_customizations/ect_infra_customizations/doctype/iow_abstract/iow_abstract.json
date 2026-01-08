@@ -1,0 +1,266 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-30 11:32:00.593247",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ybua",
+  "boq_no",
+  "description",
+  "unit",
+  "sac_code",
+  "rate",
+  "gst",
+  "section_break_xhh3",
+  "iow_boq_qty",
+  "iow_boq_amt",
+  "iow_boq_gst_amt",
+  "iow_boq_net_amount",
+  "section_break_sori",
+  "cumulative_qty",
+  "cumulative_basic_amt",
+  "column_break_zblh",
+  "cumulative_gst_amt",
+  "cumulative_net_amt",
+  "section_break_kzfj",
+  "previous_qty",
+  "previous_amt",
+  "previous_gst_amt",
+  "previous_net_amt",
+  "section_break_atog",
+  "current_qty",
+  "current_amt",
+  "current_gst_amt",
+  "current_net_amt",
+  "section_break_jg2l",
+  "remarks",
+  "type",
+  "boq_reference"
+ ],
+ "fields": [
+  {
+   "bold": 1,
+   "fieldname": "section_break_ybua",
+   "fieldtype": "Section Break",
+   "label": "BOQ Details"
+  },
+  {
+   "fieldname": "boq_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "BOQ No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Unit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sac_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "SAC CODE",
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gst",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "GST",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cumulative_qty",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cumulative Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cumulative_basic_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Cumulative Basic Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cumulative_gst_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Cumulative GST Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cumulative_net_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Cumulative Net Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_qty",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Previous Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Previous Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_gst_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Previous GST Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_net_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Previous Net Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_qty",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Current Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Current Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_gst_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Current GST Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_net_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Current Net Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "BOQ\nCOS"
+  },
+  {
+   "fieldname": "iow_boq_qty",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "BOQ Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "iow_boq_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "BOQ Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "iow_boq_gst_amt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "BOQ GST Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "iow_boq_net_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "BOQ Net Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "boq_reference",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "BOQ Reference ",
+   "options": "Project Setup Details"
+  },
+  {
+   "fieldname": "section_break_xhh3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_sori",
+   "fieldtype": "Section Break",
+   "label": "Up To Date Details"
+  },
+  {
+   "bold": 1,
+   "fieldname": "section_break_kzfj",
+   "fieldtype": "Section Break",
+   "label": "Current & Previous Details"
+  },
+  {
+   "fieldname": "section_break_atog",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_jg2l",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_zblh",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-12-10 17:04:38.893356",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "IOW Abstract",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
