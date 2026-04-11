@@ -7,6 +7,11 @@ app_description = "Ect Infra"
 app_email = "tridots@123"
 app_license = "MIT"
 
+required_apps = [
+    "frappe>=15.0.0,<16.0.0",
+    "erpnext>=15.0.0,<16.0.0"
+]
+
 
 # Includes in <head>
 # ------------------
